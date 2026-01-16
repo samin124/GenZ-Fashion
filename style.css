@@ -1,0 +1,338 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    margin:auto;
+  }
+  
+.navbar{
+ display: flex;
+ justify-content:space-between;
+ align-items: center;
+ background-color: #FFFBF0;
+ padding: none;
+ height: 100px;
+ position:relative;
+}
+.navbar .logo-part{
+    display: flex;
+    align-items: center;
+    height:39.27px;
+    width:249.11px;
+    transform: translateY(40px);
+    transform: translateX(285px);
+    gap:10px;
+}
+.logo-part img{
+    height: 39.27px;
+    width:  55.94px;
+}
+
+
+.navbar .parent{
+        display:grid;
+        grid-template-columns: 4,10;
+        position: absolute;
+        left: -50px;
+        top:50%;
+        display: grid;
+        grid-template-columns: repeat(10,8px);
+        margin-left: 550px;
+        height:100px;
+        width:150px;
+        margin-top: -70px;
+        transform: translateX(159px);
+        gap:5px;
+}
+.navbar .parent div{
+    width: 4.167px;
+    height:4.167px;
+    background-color:#FFE2AA;
+    border-radius: 50%;
+   
+}
+.navbar .genz{
+    font-weight:bold;
+    font-family: "Montserrat", sans-serif;
+    font-size: 25.43px;
+    color: #A4BC46;
+    text-transform: capitalize;
+    width:249.11px;
+}
+.navbar .fashion{
+    font-weight:bold;
+    font-size: 25.43px;
+    text-transform:capitalize;
+    font-family: "Montserrat", sans-serif;
+    width:249.11px;
+}
+.navbar .catagory{
+    margin-right: 150px;
+    gap:57px;
+}
+.navbar .catagory .navlist{
+    display: flex;
+    gap:57px;
+}
+.navbar .catagory ul li{
+    list-style: none;
+}
+.navbar .catagory ul li a{
+    text-decoration: none;
+    list-style: none;
+    font-weight: 500;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    color:black;
+    gap:57px;
+}
+.hero{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #FFFBF0;
+    height:715px;
+    align-items: center;
+}
+.hero .text{
+    height: 414px;
+    width: 357px;
+    top:180px;
+    transform: translateX(-65px);
+    margin-top: -200px;
+}
+.hero .text .p1{
+    font-size: 80px;
+    font-family: "Bebas Neue", sans-serif;
+    color:#FABE4C;
+    font-weight: 400;
+    text-transform: uppercase;
+    width:333px;
+    height:192px;
+}
+.hero .text .winter{
+    font-size: 80px;
+    font-family: "Bebas Neue", sans-serif;
+    color:#363958;
+    font-weight: 400;
+    text-transform: uppercase;
+    width:333px;
+    height:192px;
+}
+.hero .text .p3{
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    color: black;
+    word-spacing: 0;
+    padding: 0;
+    margin-left: -40px;
+    margin-top: -70px;
+    width:357px;
+    height:52px;
+    line-height: 26px;
+    font-weight: 400;
+    margin-left: 2px;
+}
+.hero .image img{
+    margin-bottom: 100px;
+    width:480.72px;
+    margin-right: 10px;
+}
+.hero .text button{
+    font-size: 20px;
+    font-family:  "Roboto", sans-serif;
+    color: black;
+    word-spacing: 0;
+    padding: 0;
+    margin-left: -40px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #A4BC46 0%, #85A019 100%);
+    width:150px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    margin-left:1px;
+    border:none;
+    color:white;
+    gap:10px;
+    
+}
+.trolley
+{
+ width:24px;
+ height:24px;
+ gap:15px;
+ margin-left: 20px;
+}
+
+.hero .text .buy{
+    width:71px;
+    height:24px;
+    font-size: 16px;
+    font-family:  "Roboto", sans-serif;
+    margin-right:25px;
+    color:white;
+    gap:15px;
+    margin-top:21px;
+}
+.woman,.man{
+    padding:10px;
+    align-items:center;
+    text-align: center;
+    column-gap:none;
+    width:1440px;
+    margin:auto;
+}
+.woman .p1,.man .p1{
+    text-align:start;
+    font-size: 48px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    margin-left: 60px;
+    width:225px;
+    height:58px;
+    color:#363958;
+}
+.woman .container, .man .container{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    align-items:center;
+    column-gap:-10px;
+    margin-left: 100px;
+}
+.container .total{
+    align-items: center;
+    text-align: center;
+    height:550px;
+    width:370px;
+    padding:20px;
+    border-radius:10px;
+    margin-left: 10px;
+    box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.05);
+
+}
+.container img{
+    height:257px;
+    width:210px;
+   text-align: center;
+   background-color: rgb(240, 238, 235);
+   padding: 50px;
+   border-radius: 20px;
+}
+.total .bottom {
+    display : flex;
+    justify-content: space-around;
+    
+}
+.total .title{
+    font-family:  "Roboto", sans-serif;
+    font-size: 24px;
+    font-weight:bold;
+    text-align: start;
+    margin-left: 30px;
+    color:#363958;
+}
+.total .lorem{
+    font-family:"Roboto", sans-serif;
+    font-size: 16px;
+    text-align: start;
+    margin: 26px;
+    color:#3E3E3E;
+    margin-left:30px;
+}
+.total .price{
+    font-family:"Roboto", sans-serif;
+    font-size: 36px;
+    text-align: start;
+    margin-top: -10px;
+    color: #FABE4C;
+    margin-left: 25px;
+    font-weight: 700;
+}
+.total button{
+    font-size: 15px;
+    font-family:"Roboto", sans-serif;
+    color: rgb(255, 255, 255);
+    margin-left:70px;
+    margin-right:30px;
+    width:150px;
+    height: 50px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #A4BC46 0%, #85A019 100%);
+    border: none;
+    margin-top:-15px;
+    align-items: center;
+    display: flex;
+}
+.main-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:1440px;
+    margin:auto;
+}
+.main-footer .image02{
+    height: 400px;
+    width:600px;
+    text-align: center;
+    margin-right: 50px;
+}
+.main-footer .footer{
+    padding:20px;
+    margin-top:70px;
+
+}
+.main-footer .footer .flex{
+    display:flex;
+    width:489px;
+    margin-left: 100px;
+    height: 135px;
+    width:500px;
+    margin-bottom:10px;
+    border-radius: 10px;
+    box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.05);
+}
+.main-footer .footer .flex img{
+    height:82px;
+    width:78px;
+    padding:25px;
+}
+.main-footer .footer .flex .features h3{
+
+    font-family:"Roboto", sans-serif;
+    font-weight:bold;
+    font-size: 24px;
+    width:206px;
+    height:28px
+}
+.main-footer .footer .flex .features h5{
+    font-size: 16px;
+    font-family:"Roboto", sans-serif;
+    font-weight:400;
+    width:272px;
+    height:52px;
+    margin-top: -10px;
+}
+
+.main-footer .image02{
+    width:599px;
+    height: 354.07px;
+    margin-top:20px;
+}
+.woman .container .btn-1 .trolley,
+.man .container .btn-1 .trolley{
+    height: 24px;
+    width:24px;
+    background:none;
+    padding: 0;
+    margin-right: 5px;
+}
+.woman .container .hero .text .buy,
+.man .container .hero .text .buy{
+    width:71px;
+    height:24px;
+    font-size: 16px;
+    font-family:  "Roboto", sans-serif;
+    margin-right:25px;
+    color:white;
+    gap:15px;
+}
